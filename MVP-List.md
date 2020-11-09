@@ -1,4 +1,4 @@
-# 1. New account creation, login, and guest/demo login (Date)
+# 1. Account Management
 * Full User Authentication Experience
 * New Account Has Multiple "Users"
 
