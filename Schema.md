@@ -18,8 +18,8 @@
 | Column Name | Data Type | Details |
 | --- | --- | -- |
 | ID | Integer | Not Null, Primary Key |
-| Genre | String | Not Null |
 | Title | String | Not Null |
+| Genre | Array | Not Null |
 | Description | String | Not Null |
 | Match Percent | Decimal | Not Null |
 | Created_At | Datetime | Not Null |
