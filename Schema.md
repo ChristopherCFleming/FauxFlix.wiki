@@ -21,7 +21,6 @@
 | Genre | String | Not Null |
 | Title | String | Not Null |
 | Description | String | Not Null |
-| Short Description | String | Not Null |
 | Match Percent | Decimal | Not Null |
 | Created_At | Datetime | Not Null |
 | Updated_At | Datetime | Not Null |
