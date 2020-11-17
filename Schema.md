@@ -5,10 +5,9 @@
 | Column Name | Data Type | Details |
 | --- | --- | -- |
 | ID | Integer | Not Null, Primary Key |
-| Username | String | Not Null |
 | Email | String | Not Null, Indexed, Unique |
 | Password_Digest | String | Not Null |
-| Session_Token | String | Not Null |
+| Session_Token | String | Not Null, Indexed, Unique |
 | Created_At | Datetime | Not Null |
 | Updated_At | Datetime | Not Null |
 * Email used to Log In
