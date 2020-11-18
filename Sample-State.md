@@ -5,7 +5,7 @@
             1: {
                 id: 1,
                 title: "Chilling Adventures of Sabrina",
-                genre: ["Scary", "Dark", "Fantasy", "Horror"],
+                genre: [genre_id, genre_id, genre_id],
                 description: "Magic and mischief collide.",
                 match_percent: 1.0
             },
