@@ -54,7 +54,10 @@
             3: {
                 id: 3,
                 email: nytimescritic@nytimes.com
-            }
+            },
+
+        sessions : {
+            session: { currentUserId: 2 }
         },
         errors : {
             login: ["Sorry, this email's already associated with another account"],
