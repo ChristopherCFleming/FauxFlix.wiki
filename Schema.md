@@ -20,10 +20,9 @@
 | id | integer | null: false, primary key |
 | title | string | null: false |
 | description | text | null: false |
-| genre_id | integer | null: false, foreign key |
 | created_at | datetime | null: false |
 | updated_at | datetime | null: false |
-* add indices on title, genre_id
+* add index on title
 
 
 # 3. Genres
