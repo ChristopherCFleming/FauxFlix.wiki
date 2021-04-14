@@ -27,6 +27,11 @@
                 thumbnail: AWS blob here
             }
         },
+        lists : {
+            1: {
+                videoId: 3
+            }
+        },
         genres : {
             1: {
                 id: 1,
