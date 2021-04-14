@@ -48,7 +48,7 @@
                 id: 1,
                 email: movie_lover333@gmail.com
             }
-       },
+        },
 
     session : {
             id: 1
