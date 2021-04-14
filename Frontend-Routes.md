@@ -30,3 +30,19 @@ Protected Routes:
       * Video Tiles
     * Footer
 
+# /list
+1. List Container
+    * Navi
+    * Video Tiles
+    * Footer
+
+# /Search
+1. Search Container
+    * Navi
+    * Video Tiles
+    * Footer
+
+# /videos/:id
+1. Video Container
+    * Video
+    * Footer
