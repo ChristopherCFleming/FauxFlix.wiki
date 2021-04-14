@@ -23,6 +23,7 @@
 | created_at | datetime | null: false |
 | updated_at | datetime | null: false |
 * add index on title
+* active storage attachments (thumbnail and video from AWS)
 
 
 # 3. Genres
@@ -46,14 +47,7 @@
 | --- | --- | -- |
 | id | integer | null: false, primary key |
 | video_id | integer | null: false, Foreign Key |
+| user_id | integer | null: false, Foreign Key |
 | created_at | datetime | null: false |
 | updated_at | datetime | null: false |
-* add index on video_id
-
-# 6.Users' Video Lists
-| Column Name | Data Type | Details |
-| --- | --- | -- |
-| id | integer | null: false, primary key |
-| user_id | integer | null: false, foreign key|
-| list_id | integer | null: false, foreign key |
-* add indices on user_id, list_id
+* add index on video_id and user_id : unique true
