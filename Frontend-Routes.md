@@ -1,13 +1,16 @@
+# /
 1. Splash
     * Navi
     * Footer
+
 # /
-> Splash 
-> >  Navi
-> >  Footer
 
 ***
-testing
+
+1. Splash
+    * Navi
+    * Footer
+
 
 
 * /login
