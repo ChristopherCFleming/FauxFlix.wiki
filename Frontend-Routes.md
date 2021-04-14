@@ -1,4 +1,4 @@
-# /
+## /
 1. Splash
     * Navi
     * Footer
@@ -20,7 +20,7 @@
 
 
 ***
-Protected Routes: 
+# Protected Routes: 
 
 # /browse
 1. Homepage Container
