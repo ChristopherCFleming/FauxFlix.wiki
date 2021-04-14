@@ -52,10 +52,9 @@
 
     session : {
             id: 1
-        },
+    },
     errors : {
             login: ["Sorry, this email's already associated with another account"],
-        }
     }
 }
 ```
