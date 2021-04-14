@@ -3,21 +3,30 @@
     * Navi
     * Footer
 
-# /
+# /login
+1. Login Container
+    * Navi
+    * Footer
 
-***
+# /signup1
+1. Signup Container P1
+    * Navi
+    * Footer
 
-1. Splash
+# /signup
+1. Signup Container
     * Navi
     * Footer
 
 
+***
+Protected Routes: 
 
-* /login
-*    *  SessionForm
-* /signup
-*    *  SessionForm
-* /Homepage
-*     * MoviesIndex
-* /Lists
-*     * ListsIndex
+# /browse
+1. Homepage Container
+    * Navi
+    * Banner Video
+    * Genre Carousels
+      * Video Tiles
+    * Footer
+
