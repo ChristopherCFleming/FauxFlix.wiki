@@ -3,17 +3,17 @@
     * Navi
     * Footer
 
-# /login
+## /login
 1. Login Container
     * Navi
     * Footer
 
-# /signup1
+## /signup1
 1. Signup Container P1
     * Navi
     * Footer
 
-# /signup
+## /signup
 1. Signup Container
     * Navi
     * Footer
@@ -22,7 +22,7 @@
 ***
 # Protected Routes: 
 
-# /browse
+## /browse
 1. Homepage Container
     * Navi
     * Banner Video
@@ -30,19 +30,19 @@
       * Video Tiles
     * Footer
 
-# /list
+## /list
 1. List Container
     * Navi
     * Video Tiles
     * Footer
 
-# /Search
+## /Search
 1. Search Container
     * Navi
     * Video Tiles
     * Footer
 
-# /videos/:id
+## /videos/:id
 1. Video Container
     * Video
     * Footer
