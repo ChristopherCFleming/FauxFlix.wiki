@@ -1,6 +1,6 @@
 1. Splash
-  * * Navi
-  * * Footer
+    * Navi
+    * Footer
 # /
 > Splash 
 > >  Navi
