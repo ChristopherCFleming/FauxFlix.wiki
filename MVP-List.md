@@ -1,23 +1,22 @@
-# 1. Host Site on Heroku (Nov 16 - Nov 17th)
+# 1. Host Site on Heroku
 
-# 2. Account Management (Nov 18th - Nov 19th)
-* Full User Authentication Experience
+# 2. Account Management
+* Full User Authentication
 * Allow user to create new account, log into existing account
-* Have Demo login in database
-* Users must be logged-in to see videos, create lists, or search for vidoes
+* Create Demo Login Account w/ easy login
+* Users must be logged-in to see videos, create lists, or search for videos
 
-# 3. Genres (Nov 20th - 21st)
-* List for Each Video
-* Can display videos by genre
+# 3. Genres
+* Display all videos by genre
 
-# 4. Display Videos (Nov 22nd - Nov 24th) 
+# 4. Show Videos
 * Auto Play Video on Successful Log In
 * Allow Preview When Hovering Over Video
 * Play in Full-Screen on Click
 
-# 5. Search (Nov 25th - Nov 26th)
-* Find Video By Title, Key Words, Genre
+# 5. Search
+* Find Video By Title, Key Words in Description
 
-# 6. Users' Video Lists (Nov 27th - Nov 28th)
+# 6. Users' Video Lists
 * A user can only create one list
 * Users can view, update, and delete videos from their list
