@@ -3,19 +3,22 @@
 
 # API Endpoints
 ## Users
-* `GET/api/users` Return user to homepage
-* `POST/api/user` Create new profile
+* `GET/api/users/:id` User info 
+* `POST/api/users` Create new profile
+
+## Session
+
+* `POST /api/session` - Sign in existing user
+* `DELETE /api/session` - Log out user
+
+## Genres
+* `GET/api/genres` Return all genres
 
 ## Videos
 * `GET/api/videos` Show All Videos
-* `GET/api/video/:id` Show specific Video
-
-## Ratings
-* `PATCH/api/rating/:id` Change current rating
+* `GET/api/videos/:id` Show specific Video
 
 ## Lists
-* `GET/api/lists` Show all lists
-* `GET/api/list/:id` Show specific list
-* `POST/api/list` Create new list
-* `PATCH/api/list/:id` Update list
-* `DELETE/api/list/:id` Remove list 
+* `GET/api/lists` Show all list associations
+* `POST/api/list` Create new list association
+* `DELETE/api/list/:id` Remove list association
