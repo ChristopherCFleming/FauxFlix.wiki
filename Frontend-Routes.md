@@ -1,7 +1,6 @@
-# /
-##  Splash
-###  Navi
-###  Footer
+1. Splash
+1. 1. Navi
+1. 1. Footer
 
 # /
 > Splash 
