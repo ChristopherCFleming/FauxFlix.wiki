@@ -1,5 +1,7 @@
-* /
+# /
 > Splash
+> > Navi
+> > Footer
 * /login
 *    *  SessionForm
 * /signup
