@@ -5,8 +5,8 @@
 
 # /
 > Splash 
-* Navi
-* Footer
+> >  Navi
+> >  Footer
 
 ***
 testing
