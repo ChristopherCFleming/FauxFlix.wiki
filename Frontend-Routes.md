@@ -2,6 +2,16 @@
 ##  Splash
 ###  Navi
 ###  Footer
+
+# /
+> Splash 
+* Navi
+* Footer
+
+***
+testing
+
+
 * /login
 *    *  SessionForm
 * /signup
